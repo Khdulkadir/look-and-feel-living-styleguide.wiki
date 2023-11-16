@@ -7,7 +7,3 @@ Voor deze deeltaak houden wij, _team OBA_, onze progressie bij aan de hand van e
 [Ontwerpen ✏️](https://github.com/Khdulkadir/look-and-feel-living-styleguide/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F)
 
 [Bouwen 🛠️](https://github.com/Khdulkadir/look-and-feel-living-styleguide/wiki/3.-Bouwen-%F0%9F%9B%A0%EF%B8%8F)
-
-[Integreren 💻](https://github.com/Khdulkadir/look-and-feel-living-styleguide/wiki/4.-Integreren-%F0%9F%92%BB)
-
-[Testen 🧑](https://github.com/Khdulkadir/look-and-feel-living-styleguide/wiki/5.-Testen-%F0%9F%A7%91)
